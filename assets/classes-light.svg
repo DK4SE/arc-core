@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 486" role="img" aria-label="Classes and subclasses in the rule book" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="28" y="40" font-size="20" fill="#1d181b" text-anchor="start" font-weight="600">Classes and subclasses in the rule book</text>
+<text x="28" y="64" font-size="15" fill="#615653" text-anchor="start" font-weight="400">Entries for each class</text>
+<path d="M230 82V472" stroke="#ddd2bd"/>
+<text x="216" y="102" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Fighter</text>
+<path d="M230 88h596.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-596.0z" fill="#b0186a"/>
+<text x="840" y="102" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">40</text>
+<text x="216" y="134" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Sorcerer</text>
+<path d="M230 120h491.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-491.0z" fill="#b0186a"/>
+<text x="735" y="134" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">33</text>
+<text x="216" y="166" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Monk</text>
+<path d="M230 152h401.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-401.0z" fill="#b0186a"/>
+<text x="645" y="166" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">27</text>
+<text x="216" y="198" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Barbarian</text>
+<path d="M230 184h341.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-341.0z" fill="#b0186a"/>
+<text x="585" y="198" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">23</text>
+<text x="216" y="230" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Cleric</text>
+<path d="M230 216h341.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-341.0z" fill="#b0186a"/>
+<text x="585" y="230" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">23</text>
+<text x="216" y="262" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Rogue</text>
+<path d="M230 248h326.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-326.0z" fill="#b0186a"/>
+<text x="570" y="262" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">22</text>
+<text x="216" y="294" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Paladin</text>
+<path d="M230 280h296.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-296.0z" fill="#b0186a"/>
+<text x="540" y="294" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">20</text>
+<text x="216" y="326" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Warlock</text>
+<path d="M230 312h296.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-296.0z" fill="#b0186a"/>
+<text x="540" y="326" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">20</text>
+<text x="216" y="358" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Druid</text>
+<path d="M230 344h251.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-251.0z" fill="#b0186a"/>
+<text x="495" y="358" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">17</text>
+<text x="216" y="390" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Ranger</text>
+<path d="M230 376h251.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-251.0z" fill="#b0186a"/>
+<text x="495" y="390" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">17</text>
+<text x="216" y="422" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Bard</text>
+<path d="M230 408h236.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-236.0z" fill="#b0186a"/>
+<text x="480" y="422" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">16</text>
+<text x="216" y="454" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Wizard</text>
+<path d="M230 440h146.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-146.0z" fill="#b0186a"/>
+<text x="390" y="454" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">10</text>
+</svg>

@@ -1,0 +1,42 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Format, lint, tests, and the manifest with its files
+        run: npm run check
+      - name: Known weaknesses in the tools
+        run: npm audit --audit-level=high
+
+  # 3,000 random fights, more than on a desk, shared by four computers.
+  fights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        from: [1, 751, 1501, 2251]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run test:long
+        env:
+          FROM: ${{ matrix.from }}
+          FIGHTS: 750

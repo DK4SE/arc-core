@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 376" role="img" aria-label="Who does the work for each kind of content" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="28" y="40" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="600">Who does the work, for what a fight can ask for</text>
+<text x="28" y="64" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">Share of the entries of each kind. On the right: handled without anything by hand</text>
+<rect x="28" y="84" width="12" height="12" rx="3" fill="#e0559f"/>
+<text x="46" y="95" font-size="14" fill="#aba09b" text-anchor="start" font-weight="400">Own rule</text>
+<rect x="126.8" y="84" width="12" height="12" rx="3" fill="#b98a2e"/>
+<text x="144.8" y="95" font-size="14" fill="#aba09b" text-anchor="start" font-weight="400">Read from its text</text>
+<rect x="296.6" y="84" width="12" height="12" rx="3" fill="#3987e5"/>
+<text x="314.6" y="95" font-size="14" fill="#aba09b" text-anchor="start" font-weight="400">From its data and effects</text>
+<rect x="516.1" y="84" width="12" height="12" rx="3" fill="#2f9e66"/>
+<text x="534.1" y="95" font-size="14" fill="#aba09b" text-anchor="start" font-weight="400">Already on the sheet</text>
+<rect x="700.1" y="84" width="12" height="12" rx="3" fill="#7c7068"/>
+<text x="718.1" y="95" font-size="14" fill="#aba09b" text-anchor="start" font-weight="400">In part or by hand</text>
+<text x="216" y="140" font-size="15" fill="#efe4cf" text-anchor="end" font-weight="400">Spells</text>
+<rect x="230.0" y="124" width="330.0" height="22" rx="2" fill="#e0559f"/>
+<rect x="562.0" y="124" width="2.1" height="22" rx="2" fill="#b98a2e"/>
+<rect x="566.1" y="124" width="263.6" height="22" rx="2" fill="#3987e5"/>
+<rect x="831.7" y="124" width="6.3" height="22" rx="2" fill="#7c7068"/>
+<text x="854" y="140" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">98.6%</text>
+<text x="216" y="180" font-size="15" fill="#efe4cf" text-anchor="end" font-weight="400">Class and subclass features</text>
+<rect x="230.0" y="164" width="410.8" height="22" rx="2" fill="#e0559f"/>
+<rect x="642.8" y="164" width="108.9" height="22" rx="2" fill="#3987e5"/>
+<rect x="753.7" y="164" width="75.0" height="22" rx="2" fill="#2f9e66"/>
+<rect x="830.8" y="164" width="7.2" height="22" rx="2" fill="#7c7068"/>
+<text x="854" y="180" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">98.5%</text>
+<text x="216" y="220" font-size="15" fill="#efe4cf" text-anchor="end" font-weight="400">Feats</text>
+<rect x="230.0" y="204" width="477.3" height="22" rx="2" fill="#e0559f"/>
+<rect x="709.3" y="204" width="128.7" height="22" rx="2" fill="#2f9e66"/>
+<text x="854" y="220" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">100%</text>
+<text x="216" y="260" font-size="15" fill="#efe4cf" text-anchor="end" font-weight="400">Species traits</text>
+<rect x="230.0" y="244" width="339.6" height="22" rx="2" fill="#e0559f"/>
+<rect x="571.6" y="244" width="120.0" height="22" rx="2" fill="#3987e5"/>
+<rect x="693.6" y="244" width="144.4" height="22" rx="2" fill="#2f9e66"/>
+<text x="854" y="260" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">100%</text>
+<text x="216" y="300" font-size="15" fill="#efe4cf" text-anchor="end" font-weight="400">Magic items</text>
+<rect x="230.0" y="284" width="128.2" height="22" rx="2" fill="#e0559f"/>
+<rect x="360.2" y="284" width="8.9" height="22" rx="2" fill="#b98a2e"/>
+<rect x="371.1" y="284" width="373.6" height="22" rx="2" fill="#3987e5"/>
+<rect x="746.7" y="284" width="84.8" height="22" rx="2" fill="#2f9e66"/>
+<rect x="833.5" y="284" width="4.5" height="22" rx="2" fill="#7c7068"/>
+<text x="854" y="300" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">98.9%</text>
+<text x="216" y="340" font-size="15" fill="#efe4cf" text-anchor="end" font-weight="400">Monster actions and traits</text>
+<rect x="230.0" y="324" width="82.1" height="22" rx="2" fill="#e0559f"/>
+<rect x="314.1" y="324" width="262.9" height="22" rx="2" fill="#b98a2e"/>
+<rect x="579.0" y="324" width="213.4" height="22" rx="2" fill="#3987e5"/>
+<rect x="794.3" y="324" width="1.5" height="22" rx="2" fill="#2f9e66"/>
+<rect x="795.8" y="324" width="42.2" height="22" rx="2" fill="#7c7068"/>
+<text x="854" y="340" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">92.8%</text>
+</svg>

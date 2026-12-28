@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 392" role="img" aria-label="Six steps: declaration, validation, resolution, reactions, application, explanation" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="1" y="8" width="294" height="168" rx="8" fill="#1a1518" stroke="#4a3c2a"/>
+<path d="M34 25l15 8.5v17l-15 8.5l-15 -8.5v-17z" fill="#e0b95e"/>
+<text x="34" y="48" font-size="16" fill="#0d1117" text-anchor="middle" font-weight="700">1</text>
+<text x="60" y="49" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="700" font-family="Palatino Linotype,Palatino,Book Antiqua,Georgia,serif">Declaration</text>
+<text x="20" y="84" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">A weapon or a spell on your</text>
+<text x="20" y="106" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">sheet, and a target on the map</text>
+<path d="M20 128h256" fill="none" stroke="#4a3c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="154" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">Longsword, at the orc</text>
+<path d="M302 92h14m-6 -6l6 6l-6 6" fill="none" stroke="#e0b95e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="323" y="8" width="294" height="168" rx="8" fill="#1a1518" stroke="#4a3c2a"/>
+<path d="M356 25l15 8.5v17l-15 8.5l-15 -8.5v-17z" fill="#e0b95e"/>
+<text x="356" y="48" font-size="16" fill="#0d1117" text-anchor="middle" font-weight="700">2</text>
+<text x="382" y="49" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="700" font-family="Palatino Linotype,Palatino,Book Antiqua,Georgia,serif">Validation</text>
+<text x="342" y="84" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">Range, sight, cover, your action</text>
+<text x="342" y="106" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">and the spell slot</text>
+<path d="M342 128h256" fill="none" stroke="#4a3c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="154" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">In reach, action free</text>
+<path d="M624 92h14m-6 -6l6 6l-6 6" fill="none" stroke="#e0b95e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="645" y="8" width="294" height="168" rx="8" fill="#1a1518" stroke="#4a3c2a"/>
+<path d="M678 25l15 8.5v17l-15 8.5l-15 -8.5v-17z" fill="#e0b95e"/>
+<text x="678" y="48" font-size="16" fill="#0d1117" text-anchor="middle" font-weight="700">3</text>
+<text x="704" y="49" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="700" font-family="Palatino Linotype,Palatino,Book Antiqua,Georgia,serif">Resolution</text>
+<text x="664" y="84" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">Attacks and saves, with all that</text>
+<text x="664" y="106" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">helps or hinders counted in</text>
+<path d="M664 128h256" fill="none" stroke="#4a3c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="664" y="154" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">17 against AC 13: a hit</text>
+<path d="M792 182v14H148v14m-6 -6l6 6l6 -6" fill="none" stroke="#e0b95e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1" y="216" width="294" height="168" rx="8" fill="#1a1518" stroke="#4a3c2a"/>
+<path d="M34 233l15 8.5v17l-15 8.5l-15 -8.5v-17z" fill="#e0b95e"/>
+<text x="34" y="256" font-size="16" fill="#0d1117" text-anchor="middle" font-weight="700">4</text>
+<text x="60" y="257" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="700" font-family="Palatino Linotype,Palatino,Book Antiqua,Georgia,serif">Reactions</text>
+<text x="20" y="292" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">Shield, Parry and the like are</text>
+<text x="20" y="314" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">offered to whoever has them</text>
+<path d="M20 336h256" fill="none" stroke="#4a3c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="362" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">The orc has nothing</text>
+<path d="M302 300h14m-6 -6l6 6l-6 6" fill="none" stroke="#e0b95e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="323" y="216" width="294" height="168" rx="8" fill="#1a1518" stroke="#4a3c2a"/>
+<path d="M356 233l15 8.5v17l-15 8.5l-15 -8.5v-17z" fill="#e0b95e"/>
+<text x="356" y="256" font-size="16" fill="#0d1117" text-anchor="middle" font-weight="700">5</text>
+<text x="382" y="257" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="700" font-family="Palatino Linotype,Palatino,Book Antiqua,Georgia,serif">Application</text>
+<text x="342" y="292" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">Damage, conditions and the end</text>
+<text x="342" y="314" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">of Concentration, all at once</text>
+<path d="M342 336h256" fill="none" stroke="#4a3c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="362" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">The orc loses 9 HP</text>
+<path d="M624 300h14m-6 -6l6 6l-6 6" fill="none" stroke="#e0b95e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="645" y="216" width="294" height="168" rx="8" fill="#1a1518" stroke="#4a3c2a"/>
+<path d="M678 233l15 8.5v17l-15 8.5l-15 -8.5v-17z" fill="#e0b95e"/>
+<text x="678" y="256" font-size="16" fill="#0d1117" text-anchor="middle" font-weight="700">6</text>
+<text x="704" y="257" font-size="20" fill="#efe4cf" text-anchor="start" font-weight="700" font-family="Palatino Linotype,Palatino,Book Antiqua,Georgia,serif">Explanation</text>
+<text x="664" y="292" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">One card with every reason,</text>
+<text x="664" y="314" font-size="15" fill="#aba09b" text-anchor="start" font-weight="400">and a button that undoes it</text>
+<path d="M664 336h256" fill="none" stroke="#4a3c2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="664" y="362" font-size="15" fill="#efe4cf" text-anchor="start" font-weight="600">Why?  ·  Undo</text>
+</svg>

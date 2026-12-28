@@ -1,0 +1,64 @@
+{
+  "id": "arc-core",
+  "title": "ARC – CORE",
+  "description": "Fast, readable combat automation for dnd5e. Attacks, saves, damage, effects, Reactions and areas run from small shared rules instead of per-item code.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "DK4SE",
+      "url": "https://github.com/DK4SE"
+    }
+  ],
+  "url": "https://github.com/DK4SE/arc-core",
+  "bugs": "https://github.com/DK4SE/arc-core/issues",
+  "readme": "https://github.com/DK4SE/arc-core#readme",
+  "changelog": "https://github.com/DK4SE/arc-core/blob/main/CHANGELOG.md",
+  "license": "https://github.com/DK4SE/arc-core/blob/main/LICENSE",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0",
+          "verified": "6.1.2"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "arc-ui",
+        "type": "module",
+        "reason": "Optional: an action bar, party portraits and the turn order. ARC – CORE works without it."
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "midi-qol",
+        "type": "module",
+        "reason": "Both modules control the combat flow."
+      },
+      {
+        "id": "dnd5e-combat",
+        "type": "module",
+        "reason": "Both modules control the combat flow."
+      },
+      {
+        "id": "automated-conditions-5e",
+        "type": "module",
+        "reason": "Both modules apply Advantage and Disadvantage from conditions."
+      },
+      {
+        "id": "swift-combat",
+        "type": "module",
+        "reason": "This module under its old name."
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/arc-core.css"]
+}

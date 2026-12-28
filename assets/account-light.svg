@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 232" role="img" aria-label="Sentences with a rule in 503 monsters, before and now" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="28" y="40" font-size="20" fill="#1d181b" text-anchor="start" font-weight="600">What becomes of every sentence with a rule in it</text>
+<text x="28" y="64" font-size="15" fill="#615653" text-anchor="start" font-weight="400">503 monsters of the 2024 Monster Manual</text>
+<rect x="28" y="84" width="12" height="12" rx="3" fill="#b0186a"/>
+<text x="46" y="95" font-size="14" fill="#615653" text-anchor="start" font-weight="400">Carried out</text>
+<rect x="152.1" y="84" width="12" height="12" rx="3" fill="#a8741a"/>
+<text x="170.1" y="95" font-size="14" fill="#615653" text-anchor="start" font-weight="400">Told to the table</text>
+<rect x="318.79999999999995" y="84" width="12" height="12" rx="3" fill="#90826f"/>
+<text x="336.79999999999995" y="95" font-size="14" fill="#615653" text-anchor="start" font-weight="400">Passed over, and nobody was told</text>
+<text x="76" y="142" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Before</text>
+<rect x="90.0" y="122" width="644.6" height="28" rx="3" fill="#b0186a"/>
+<rect x="736.6" y="122" width="5.9" height="28" rx="3" fill="#a8741a"/>
+<rect x="744.4" y="122" width="63.6" height="28" rx="3" fill="#90826f"/>
+<text x="822" y="142" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">350 lost</text>
+<text x="76" y="190" font-size="15" fill="#1d181b" text-anchor="end" font-weight="400">Now</text>
+<rect x="90.0" y="170" width="664.1" height="28" rx="3" fill="#b0186a"/>
+<rect x="756.1" y="170" width="51.9" height="28" rx="3" fill="#a8741a"/>
+<text x="822" y="190" font-size="15" fill="#1d181b" text-anchor="start" font-weight="600">none lost</text>
+</svg>

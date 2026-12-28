@@ -1,0 +1,32 @@
+name: Wrong rule
+description: ARC carries out a spell, feature or item differently from the 2024 rules
+labels: [wrong rule]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Which spell, feature, item or monster?
+      placeholder: Shield
+    validations:
+      required: true
+  - type: textarea
+    id: does
+    attributes:
+      label: What does ARC do, and what do the rules say?
+      description: In your own words, with the book and page if you have them. Please do not copy the text of the book.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Foundry, dnd5e and ARC. "Report a bug" in the game fills them in for you.
+      placeholder: Foundry 14.371, dnd5e 6.1.2, ARC – CORE 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: The report of the card
+      description: The "Copy report" button on the card.
+      render: text

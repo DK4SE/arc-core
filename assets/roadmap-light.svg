@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 226" role="img" aria-label="Roadmap: where each of the nine steps is" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="28" y="40" font-size="20" fill="#1d181b" text-anchor="start" font-weight="600">The way to version 1.0.0</text>
+<path d="M78.88888888888889 118H861.1111111111111" stroke="#ddd2bd" stroke-width="3"/>
+<circle cx="78.88888888888889" cy="118" r="19" fill="#b0186a" stroke="#b0186a" stroke-width="3"/>
+<text x="78.88888888888889" y="124" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<text x="78.88888888888889" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Foundation</text>
+<text x="78.88888888888889" y="183" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">done</text>
+<circle cx="176.66666666666666" cy="118" r="19" fill="#b0186a" stroke="#b0186a" stroke-width="3"/>
+<text x="176.66666666666666" y="124" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<text x="176.66666666666666" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Core</text>
+<text x="176.66666666666666" y="179" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">architecture</text>
+<text x="176.66666666666666" y="200" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">done</text>
+<circle cx="274.44444444444446" cy="118" r="19" fill="#ffffff" stroke="#b0186a" stroke-width="3"/>
+<path d="M274.44444444444446 104a14 14 0 0 1 0 28z" fill="#b0186a" fill-opacity=".45"/>
+<text x="274.44444444444446" y="124" font-size="16" fill="#1d181b" text-anchor="middle" font-weight="600">3</text>
+<text x="274.44444444444446" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Rules</text>
+<text x="274.44444444444446" y="179" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">automation</text>
+<text x="274.44444444444446" y="200" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">in progress</text>
+<circle cx="372.2222222222222" cy="118" r="19" fill="#b0186a" stroke="#b0186a" stroke-width="3"/>
+<text x="372.2222222222222" y="124" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<text x="372.2222222222222" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Combat</text>
+<text x="372.2222222222222" y="179" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">engine</text>
+<text x="372.2222222222222" y="200" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">done, not proven</text>
+<circle cx="470" cy="118" r="19" fill="#b0186a" stroke="#b0186a" stroke-width="3"/>
+<text x="470" y="124" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="600">5</text>
+<text x="470" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Interface</text>
+<text x="470" y="183" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">done, not proven</text>
+<path d="M560.7777777777777 74h14l-7 9z" fill="#1d181b"/>
+<text x="567.7777777777777" y="66" font-size="14" fill="#1d181b" text-anchor="middle" font-weight="600">We are here</text>
+<circle cx="567.7777777777777" cy="118" r="19" fill="#ffffff" stroke="#b0186a" stroke-width="3"/>
+<path d="M567.7777777777777 104a14 14 0 0 1 0 28z" fill="#b0186a" fill-opacity=".45"/>
+<text x="567.7777777777777" y="124" font-size="16" fill="#1d181b" text-anchor="middle" font-weight="600">6</text>
+<text x="567.7777777777777" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Playtest</text>
+<text x="567.7777777777777" y="183" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">in progress</text>
+<circle cx="665.5555555555555" cy="118" r="19" fill="#ffffff" stroke="#90826f" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="665.5555555555555" y="124" font-size="16" fill="#1d181b" text-anchor="middle" font-weight="600">7</text>
+<text x="665.5555555555555" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Speed</text>
+<text x="665.5555555555555" y="183" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">planned</text>
+<circle cx="763.3333333333333" cy="118" r="19" fill="#ffffff" stroke="#b0186a" stroke-width="3"/>
+<path d="M763.3333333333333 104a14 14 0 0 1 0 28z" fill="#b0186a" fill-opacity=".45"/>
+<text x="763.3333333333333" y="124" font-size="16" fill="#1d181b" text-anchor="middle" font-weight="600">8</text>
+<text x="763.3333333333333" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Documentation</text>
+<text x="763.3333333333333" y="183" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">in progress</text>
+<circle cx="861.1111111111111" cy="118" r="19" fill="#ffffff" stroke="#90826f" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="861.1111111111111" y="124" font-size="16" fill="#1d181b" text-anchor="middle" font-weight="600">9</text>
+<text x="861.1111111111111" y="162" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">Public</text>
+<text x="861.1111111111111" y="179" font-size="13.5" fill="#1d181b" text-anchor="middle" font-weight="400">release</text>
+<text x="861.1111111111111" y="200" font-size="12" fill="#615653" text-anchor="middle" font-weight="400">planned</text>
+</svg>
